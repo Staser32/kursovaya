@@ -4,6 +4,8 @@
 
 # Папки сборки и кэш CMake
 /build/
+/build64/
+/out/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
